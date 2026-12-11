@@ -1,0 +1,5 @@
+summary: python3 runtime
+webpage: https://www.python.org/
+version: 3.11.11
+bin-url: https://github.com/leleliu008/python-distribution/releases/download/3.11.11/python-3.11.11-dragonflybsd-6.4-x86_64.tar.xz
+bin-sha: d6f7053d548b45eb924ff188f7dda465dce785d6e96f275d9ca86719789b59d2
