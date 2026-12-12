@@ -1,5 +1,5 @@
 summary: Yet another assembler, a complete reimplementation of NASM
-webpage: https://yasm.tortall.net
-version: 1.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/yasm-1.3.0-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 67a888c63973f157ec1c6246e9b9edd1d6f0aff97c906ca1d4704772a45b659f
+webpage: https://github.com/yasm/yasm
+version: 2026.12.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/yasm-2026.12.12-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: e225470d4d7440b773c7f1b47fcf7927ce1a87bc6ab3c45e2b62d1f6d4a54bb1

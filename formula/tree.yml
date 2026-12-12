@@ -1,5 +1,5 @@
 summary: Display directories as trees (with optional color/HTML output)
-webpage: http://mama.indstate.edu/users/ice/tree
-version: 2.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/tree-2.1.1-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 8a01ccf5be9f259e2d48fd1e24b85fa0504d5f8b504517636a8237c41bce3685
+webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
+version: 2.2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/tree-2.2.1-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 5682992ead1149d11a081aacec0d96802d3e43a63df41eb748cb2d42c59781d5

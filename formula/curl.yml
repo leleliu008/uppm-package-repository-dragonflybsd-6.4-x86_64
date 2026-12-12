@@ -1,5 +1,5 @@
-summary: Get a file from an HTTP, HTTPS or FTP server
-webpage: https://curl.haxx.se/
-version: 8.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/curl-8.3.0-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 41c0d07f12b53f199ab528d2c3842f20218b0b35efae03830c4433f7ac8662c8
+summary: A command-line tool for transferring data from/to an HTTP, HTTPS or FTP server
+webpage: https://curl.se/
+version: 8.23.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/curl-8.23.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 9394ad94883fb2c8c0ed4541715243bae47eab8e27c92b7a5197f44a2def620f

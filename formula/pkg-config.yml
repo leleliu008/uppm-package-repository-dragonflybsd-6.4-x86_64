@@ -1,1 +1,5 @@
-pkgconf.yml
+summary: A command-line tool to help you insert the correct compiler options when compiling objects and/or linking libraries
+webpage: https://freedesktop.org/wiki/Software/pkg-config
+version: 0.29.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/pkg-config-0.29.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 997c20427ad5134a37c1549ac7b370537dc5b953125ec9056ac065f19dc74df8

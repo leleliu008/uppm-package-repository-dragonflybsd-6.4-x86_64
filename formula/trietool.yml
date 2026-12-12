@@ -1,0 +1,5 @@
+summary: A command-line tool for manipulating double-array trie data
+webpage: https://linux.thai.net/~thep/datrie/datrie.html
+version: 0.2.14
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/trietool-0.2.14-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: c4ce0e1cd438fe554c0803651e8df3aa36400be27d258a3f0aed082a7d560a05

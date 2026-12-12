@@ -1,5 +1,5 @@
 summary: A modern diagram scripting language that turns text to diagrams
-webpage: https://github.com/terrastruct/d2
-version: 0.6.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/d2-0.6.6-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 9c830ede62a391385ef8f9afff8dc93032f2485702c2885365f93d0e2a62bdb9
+webpage: https://github.com/d2lang/d2
+version: 0.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/d2-0.11.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 8991c16ef4ac5a0a10ed8905887643e77e738400530044a77c39d99114f5c661

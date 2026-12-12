@@ -1,5 +1,5 @@
-summary: a command-line tool to get your system information.
-webpage: https://github.com/leleliu008/C-examples
-version: 2023.12.04
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/sysinfo-2023.12.04-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 8af0cc58358cf9b4b6ef5807a4c237d871da9bf0bdc0c5bbc6d18eb999f8b0e1
+summary: A command-line utility to print your currently running system information
+webpage: https://github.com/leleliu008/sysinfo
+version: 2026.12.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/sysinfo-2026.12.12-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 54e6fe51c0822d7972352cef8a990ed105b005fe13c763c3e6d7b3fc10f4e04a

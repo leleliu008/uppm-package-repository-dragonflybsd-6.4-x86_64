@@ -1,0 +1,5 @@
+summary: A command-line tool to convert markdown into roff (man pages)
+webpage: https://github.com/cpuguy83/go-md2man
+version: 2.0.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/go-md2man-2.0.7-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 1b285a4c32b91ad4f1572a169aa85127d4fe6af599647ccac4a899973a7faaa5

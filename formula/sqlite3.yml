@@ -1,5 +1,5 @@
-summary: A small, fast, self-contained, high-reliability, full-featured, SQL database engine written in C
-webpage: https://www.sqlite.org/
-version: 3.44.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/sqlite3-3.44.0-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 7eef6d61345c289ec0febd9b7b422a5d5a5fd1edb3dda273bd13589d173656de
+summary: A command-line tool for interacting with SQLite databases
+webpage: https://sqlite.org/
+version: 3.51.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/sqlite3-3.51.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 8164386706261acb3085afcf9dfa67f65353d1e214e7af319561970bbb82ff10

@@ -1,0 +1,5 @@
+summary: A command-line tool for converting bitmaps to vector graphics
+webpage: https://potrace.sourceforge.io/
+version: 1.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/potrace-1.16-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: d52eac4550926dbff1d7d72b596bcd81850a192d4923e3ca78f8aa02ef164666

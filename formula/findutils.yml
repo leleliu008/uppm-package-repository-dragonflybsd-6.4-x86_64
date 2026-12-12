@@ -1,5 +1,5 @@
-summary: Collection of GNU find, xargs, and locate
+summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
-version: 4.9.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/findutils-4.9.0-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 31925f1325b06b3043512cfa56b815aa06fb74666a38416376b633ab985d3f46
+version: 4.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/findutils-4.11.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 307999c8edc165796695c75a4664ad9fa9357c82064e13140fe31b9f02bc744c

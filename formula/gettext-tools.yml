@@ -1,5 +1,5 @@
 summary: GNU internationalization (i18n) and localization (l10n) library
 webpage: https://www.gnu.org/software/gettext
-version: 0.21.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/gettext-tools-0.21.1-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 2cce8853c43a1d8fad0fe0ff2bb0aa97fd6d2c658f79c4ab2f76770d965e8b3d
+version: 1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/gettext-tools-1.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 9f856ca1a1b2c05ac5af4b78ffaf89aa9a833fd40a3a66bdece6808a2f3d8f5a

@@ -1,0 +1,5 @@
+summary: A collections of command-line utilities provided by libxml2
+webpage: https://gitlab.gnome.org/GNOME/libxml2
+version: 2.15.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/xmlutils-2.15.3-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 797830f9c7f62e7a72912b7d366715079531c662427a2322b387fe957e386052

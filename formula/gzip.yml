@@ -1,5 +1,5 @@
 summary: A popular data compression program developed by GNU
 webpage: https://www.gnu.org/software/gzip
-version: 1.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/gzip-1.13-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: e987d81d4abc3bf5aad62ae8305349b21e1e96232c1fc9cff295a62d9d3eeca7
+version: 1.15
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/gzip-1.15-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 2cbcd016afecca0412a0de91dcc2cb691c88d2354740fc2f8a403c47c63f6dad

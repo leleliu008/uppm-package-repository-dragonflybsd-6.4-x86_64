@@ -1,5 +1,5 @@
 summary: Reimplementation of pkg-config
-webpage: http://pkgconf.org
+webpage: https://github.com/pkgconf/pkgconf
 version: 3.0.11
-bin-url: https://github.com/leleliu008/ppkg-package-manually-build/releases/download/pkgconf-3.0.11-dragonflybsd-6.4-x86_64.release.tar.xz/pkgconf-3.0.11-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 9e5fafbc5ba37b2f2cef5ee91749d151737baf53a1e612ada53433cadf12aff7
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.12/pkgconf-3.0.11-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: bbfacde401f435294bcecce4eab5057176de60564becebac5f4a26cb6a1ebc07
