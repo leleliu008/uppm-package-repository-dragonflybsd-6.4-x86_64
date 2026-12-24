@@ -30,6 +30,8 @@ jobs:
           version: '6.4.2'
           shell: bash
           run: |
+            set -e
+
             run() {
                 printf '%b\n' "\033[0;35m==>\033[0m \033[0;32m$*\033[0m" >&2
                 "$@"
@@ -37,6 +39,10 @@ jobs:
 
             run ./ppkg setup
             run ./ppkg update
+
+            run ./ppkg formula-set gawk src-url https://ftp.gnu.org/gnu/gawk/gawk-5.3.1.tar.xz
+            run ./ppkg formula-set gawk src-sha 694db764812a6236423d4ff40ceb7b6c4c441301b72ad502bb5c27e00cd56f78
+
             run ./ppkg install ${{ matrix.pkg }} --static
             run ./ppkg bundle  ${{ matrix.pkg }} .tar.xz
 
@@ -46,17 +52,15 @@ jobs:
 
             PACKAGE_BIN_FILENAME="$(ls *.tar.xz)"
 
-            SHA256SUM="$(~/.uppm/installed/coreutils/bin/sha256sum "$PACKAGE_BIN_FILENAME")"
+            SHA256SUM="$(~/.uppm/installed/coreutils/bin/sha256sum *.tar.xz)"
 
             PACKAGE_BIN_SHA="${SHA256SUM%%' '*}"
-
-            PACKAGE_BIN_URL="https://github.com/${{ github.repository }}/releases/download/@TAGNAME@/$PACKAGE_BIN_FILENAME"
 
             cat > ${{ matrix.pkg }}.yml <<EOF
             summary: $PACKAGE_SUMMARY
             webpage: $PACKAGE_WEB_URL
             version: $PACKAGE_VERSION
-            bin-url: $PACKAGE_BIN_URL
+            bin-url: $PACKAGE_BIN_FILENAME
             bin-sha: $PACKAGE_BIN_SHA
             EOF
 
@@ -87,8 +91,6 @@ jobs:
 
       - run: ls
 
-      - run: mv *.yml formula/
-
       - name: create notes.md
         run: |
           cat > notes.md <<EOF
@@ -109,9 +111,30 @@ jobs:
       - run: git config --global user.name  leleliu008
       - run: git config --global user.email leleliu008@gmail.com
 
-      - run: git pull
+      - run: git pull --rebase=true
 
-      - run: sed -i 's|@TAGNAME@|${{ steps.tagname.outputs.TAGNAME }}|' formula/*.yml
+      - run: |
+          set -ex
+
+          for f in *.yml
+          do
+            TARBALL_FILENAME="$(sed -n '/^bin-url: /p' "$f")"
+            TARBALL_FILENAME="${TARBALL_FILENAME#'bin-url: '}"
+
+            TARBALL_SHA_EXPECTED="$(sed -n '/^bin-sha: /p' "$f" | cut -c10-)"
+            TARBALL_SHA_ACTUALLY="$(sha256sum "$TARBALL_FILENAME" | cut -d ' ' -f1)"
+
+            if [ "$TARBALL_SHA_EXPECTED" != "$TARBALL_SHA_ACTUALLY" ] ; then
+                printf 'sha256sum mismatch.\n    expect : %s\n    actual : %s\n' "$TARBALL_SHA_EXPECTED" "$TARBALL_SHA_ACTUALLY"
+                exit 1
+            fi
+
+            TARBALL_URL="https://github.com/${{ github.repository }}/releases/download/${{ steps.tagname.outputs.TAGNAME }}/$TARBALL_FILENAME"
+
+            sed -i "/^bin-url: /c bin-url: $TARBALL_URL" "$f"
+          done
+
+      - run: mv *.yml formula/
 
       - run: git add formula
       - run: git commit -m 'publish new version ${{ steps.tagname.outputs.TAGNAME }}'
