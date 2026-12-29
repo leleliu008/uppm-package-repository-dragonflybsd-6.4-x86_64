@@ -1,0 +1,5 @@
+summary: Arbitrary precision numeric processing language
+webpage: https://www.gnu.org/software/bc
+version: 1.08.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/bc-1.08.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 4f19cb7c6119074610bf6add4c0bff9a7e7b00f02413a9f4ea22da723db6e9e4

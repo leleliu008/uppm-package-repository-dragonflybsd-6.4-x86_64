@@ -1,5 +1,5 @@
-summary: File comparison utilities
+summary: A package of several programs related to finding differences between files
 webpage: https://www.gnu.org/software/diffutils
-version: 3.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/diffutils-3.10-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 3f1b7918a6d31471e1189b2261d98d0911cc6dc3faa1c0585d5e332f1ab26379
+version: 3.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/diffutils-3.12-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 2dc030f8769e85a2fcf152f7ea74502bc3fded188e4726bfa4c2b7ba0bd6d0d2

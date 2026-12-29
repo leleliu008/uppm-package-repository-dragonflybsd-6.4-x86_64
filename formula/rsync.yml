@@ -1,0 +1,5 @@
+summary: A command-line tool for synchronizing files
+webpage: https://rsync.samba.org/
+version: 3.5.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/rsync-3.5.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 578fe01991681b89dab6ea232eb281c28ad48e4591cf935acc3164dfed642e7e

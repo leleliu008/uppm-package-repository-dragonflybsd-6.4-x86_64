@@ -1,0 +1,5 @@
+summary: A command-line interface that brings github.com functionality to your terminal
+webpage: https://github.com/cli/cli
+version: 2.108.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/gh-2.108.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 7a0fb99a4f04c4d0f8660c213800956d6813cd34210231e97eb9fb9855e45422

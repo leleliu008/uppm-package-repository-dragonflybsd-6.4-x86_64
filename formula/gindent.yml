@@ -1,0 +1,5 @@
+summary: C code prettifier
+webpage: https://www.gnu.org/software/indent
+version: 2.2.13
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/gindent-2.2.13-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 85a3cd1db739be8f0e0bdda0a6533c2e97504be46aaf3296c0517048a2c245d1

@@ -1,5 +1,5 @@
 summary: Macro processing language
 webpage: https://www.gnu.org/software/m4
-version: 1.4.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/gm4-1.4.19-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 398fa30495e669eb214ae6b6477dfba409e48a52028754dab9451746231c0bb9
+version: 1.4.21
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/gm4-1.4.21-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: f495dfda622e6cbad9aa8f339623c037ca19ca7242f2ac15ad7d4604e67fdd8f

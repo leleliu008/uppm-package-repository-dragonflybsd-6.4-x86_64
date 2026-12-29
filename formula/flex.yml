@@ -1,5 +1,5 @@
 summary: Fast Lexical Analyzer, generates Scanners (tokenizers)
 webpage: https://github.com/westes/flex
-version: 2.6.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/flex-2.6.4-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 130a3b9442d6a40812f5c2c866ad7ebd80da97c9a031452646bfa3eb4de8f191
+version: 2.7.26
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/flex-2.7.26-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: dcc2ec30e6f53f960bea5916446f05cd180f76aa53327e23a5be9c3c7f04054a

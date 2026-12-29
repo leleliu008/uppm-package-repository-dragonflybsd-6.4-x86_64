@@ -1,0 +1,5 @@
+summary: A command-line option parsing utility
+webpage: https://github.com/util-linux/util-linux
+version: 2.42.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/getopt-2.42.4-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 8e5f9c7faae31629162544c336804267b54abd2b8b3c3cad43290191efcae2d6

@@ -1,0 +1,5 @@
+summary: A collection of command-line tools for manipulating PostScript Type 1 fonts
+webpage: https://www.lcdf.org/type/
+version: 1.42
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/t1utils-1.42-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 364d757254288d7b3e577de8083db27d69b4eaeabc104c0e9c0e80f13ba3fab8

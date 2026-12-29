@@ -1,5 +1,5 @@
 summary: A command-line fuzzy finder written in Go
 webpage: https://github.com/junegunn/fzf
-version: 0.43.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/fzf-0.43.0-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 74a23c22c68ec32be4e704cb26ed56aad11df31755636158f3fb6a5cd32f8d6f
+version: 0.76.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/fzf-0.76.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 4f36282c16a7bca7e6e76e47311cdfdc48090f9029a12b3de008cccbfa3bb25b

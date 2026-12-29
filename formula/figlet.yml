@@ -1,0 +1,5 @@
+summary: Banner-like program prints strings as ASCII art
+webpage: https://www.figlet.org/
+version: 2.2.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/figlet-2.2.5-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 057c489c38e6057e0895d54d09866183a63fc22f4d1e086f989f825a7a971df3

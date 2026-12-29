@@ -1,5 +1,5 @@
 summary: GNU implementation of the famous stream editor
 webpage: https://www.gnu.org/software/sed
 version: 4.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.15/gsed-4.10-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 9d2a93c480fa8a862b7d93e96002cadea299f74561fa760e28f94193fdc0da36
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/gsed-4.10-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: e3ca7bdf414c9333d8859191e0699f48093e9876efec474664fb0ba0f482c8a6

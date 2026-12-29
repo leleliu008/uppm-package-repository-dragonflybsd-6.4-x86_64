@@ -1,5 +1,5 @@
 summary: GNU grep, egrep and fgrep
 webpage: https://www.gnu.org/software/grep
-version: 3.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/grep-3.11-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: b718108940b2bc5d2d138400d7ed6c0ca5e4f538862bdfbcfc053304c29b53b7
+version: 3.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/grep-3.12-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 01640dc9d8dbb4a0a72a32e8041b6e2a5040495910af2115c1eb0b41ba9f6ae7

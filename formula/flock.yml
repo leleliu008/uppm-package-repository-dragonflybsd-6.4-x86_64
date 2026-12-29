@@ -1,0 +1,5 @@
+summary: flock(1) locks files
+webpage: https://github.com/discoteq/flock
+version: 0.4.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/flock-0.4.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: ea1a64a547ddbd594ca13c08b2f495bd16e07284a479da5051d21b798b385e29

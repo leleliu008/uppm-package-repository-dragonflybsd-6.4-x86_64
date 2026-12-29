@@ -1,0 +1,5 @@
+summary: A command-line tool for generating documentation from annotated programming language source files
+webpage: https://www.doxygen.nl/
+version: 1.18.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/doxygen-1.18.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 731f2b50cc8a1fd1d6ed6f92bd380f69a36a60f58cddfbd87b3aa825a61d5d85

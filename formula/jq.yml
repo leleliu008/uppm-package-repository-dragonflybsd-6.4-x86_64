@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
-webpage: https://stedolan.github.io/jq
-version: 1.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/jq-1.7-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: a2ef693a1d51b9274a9251fdf03161765410edc553ce63f0c1db15b6c7533d69
+webpage: https://jqlang.github.io/jq/
+version: 1.8.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.29/jq-1.8.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: a345ca8c61111a2ca7612e15059757f7a1028cb2edf70fbb6f21fdafa2d0406a
